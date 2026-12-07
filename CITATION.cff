@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper and the archived release."
+title: "des-drug-density: reproducible analysis of theoretical drug density in coronary drug-eluting stent systems"
+version: 1.0.0
+date-released: "2026-12-07"  # TODO: set to the v1.0.0 release date
+license: MIT
+repository-code: "https://github.com/adityaamiddha/des-drug-density"
+doi: "10.5281/zenodo.TODO"  # TODO: Zenodo DOI minted by the v1.0.0 release
+keywords:
+  - drug-eluting stents
+  - stent overexpansion
+  - drug density
+  - reproducibility
+authors:
+  - family-names: Bhasin
+    given-names: Dinkar
+    affiliation: "Department of Cardiology, PGIMER Chandigarh"
+  - family-names: Midha
+    given-names: Aditya
+  - family-names: Singh
+    given-names: Mukesh
+preferred-citation:
+  type: article
+  title: "Effect of Overexpansion and Design-Family Transitions on Theoretical Drug Density in Six Contemporary Coronary Drug-Eluting Stent Systems"
+  authors:
+    - family-names: Bhasin
+      given-names: Dinkar
+    - family-names: Midha
+      given-names: Aditya
+    - family-names: Singh
+      given-names: Mukesh
+  journal: "TODO: journal (fill once accepted)"
+  year: 2026

@@ -1,0 +1,14 @@
+{
+  "title": "des-drug-density: reproducible analysis of theoretical drug density in coronary drug-eluting stent systems",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Code and source-linked data that regenerate every number, table and figure of the paper 'Effect of Overexpansion and Design-Family Transitions on Theoretical Drug Density in Six Contemporary Coronary Drug-Eluting Stent Systems'. The metric is labeled drug mass per unit of modeled luminal surface area; it does not measure drug uptake, safety or outcomes.",
+  "creators": [
+    {"name": "Bhasin, Dinkar", "affiliation": "Department of Cardiology, PGIMER Chandigarh"},
+    {"name": "Midha, Aditya"},
+    {"name": "Singh, Mukesh"}
+  ],
+  "license": "MIT",
+  "keywords": ["drug-eluting stents", "stent overexpansion", "drug density", "reproducibility"],
+  "access_right": "open"
+}

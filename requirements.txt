@@ -1,0 +1,14 @@
+# Exact pins for reproduction. The reference environment is Python 3.13 (first block).
+# numpy 2.5 / scipy 1.18 do not ship wheels for Python 3.10-3.11, so those versions get
+# the newest compatible releases; all tests pass on every version in the CI matrix.
+numpy==2.5.3; python_version >= "3.12"
+scipy==1.18.1; python_version >= "3.12"
+matplotlib==3.11.2; python_version >= "3.11"
+pandas==3.1.2; python_version >= "3.11"
+numpy==2.4.6; python_version == "3.11"
+scipy==1.17.1; python_version == "3.11"
+numpy==2.2.6; python_version < "3.11"
+scipy==1.15.3; python_version < "3.11"
+matplotlib==3.10.9; python_version < "3.11"
+pandas==2.3.3; python_version < "3.11"
+pytest==9.2.0

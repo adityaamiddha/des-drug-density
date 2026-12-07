@@ -1,0 +1,5 @@
+platform,systems,drug,coating_coverage,nominal_loading_ug_per_mm2,manufacturer
+XIENCE,"XIENCE Sierra; XIENCE Skypoint",everolimus,"all surfaces (conformal)",1.0,Abbott Vascular
+ONYX,"Resolute Onyx; Onyx Frontier",zotarolimus,"entire stent surface",1.6,Medtronic
+SYNERGY,"SYNERGY XD",everolimus,"abluminal only",1.0,Boston Scientific
+ORSIRO,"Orsiro Mission",sirolimus,"all surfaces",1.4,Biotronik
